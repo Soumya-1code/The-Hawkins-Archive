@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Hawkins Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="stranger_things_4_vol2.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Navbar -->
+    <nav>
+        <h2 class="logo">THE HAWKINS ARCHIVE</h2>
+        <ul>
+            <li onclick="showSection('home')">Home</li>
+            <li onclick="showSection('characters')">Characters</li>
+            <li onclick="showSection('places')">Places</li>
+            <li onclick="showSection('seasons')">Seasons</li>
+            <li onclick="showSection('creatures')">Creatures</li>
+        </ul>
+        <button onclick="toggleMusic()" class="music-btn">🎵</button>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="active hero">
+        <h1>STRANGER THINGS</h1>
+        <p>Explore the Hawkins Universe</p>
+        <button class="enter-btn" onclick="showSection('characters')">ENTER</button>
+    </section>
+
+    <!-- CHARACTERS -->
+    <section id="characters">
+        <h2>Main Characters</h2>
+        <div class="grid">
+            <div class="card"><img src="mike.jpg"><h3>Mike Wheeler</h3></div>
+            <div class="card"><img src="will.jpg"><h3>Will Byers</h3></div>
+            <div class="card"><img src="eleven.jpg"><h3>Eleven</h3></div>
+            <div class="card"><img src="lucus.jpg"><h3>Lucas Sinclair</h3></div>
+            <div class="card"><img src="dustin.jpg"><h3>Dustin Henderson</h3></div>
+        </div>
+    </section>
+
+    <!-- PLACES -->
+    <section id="places">
+        <h2>Iconic Places</h2>
+        <div class="grid">
+            <div class="card"><img src="Hawkins.jpg"><h3>Hawkins</h3><p>Small Indiana town hiding dark secrets.</p></div>
+            <div class="card"><img src="hawkins lab.jpg"><h3>Hawkins Lab</h3><p>Secret government experiments happened here.</p></div>
+            <div class="card"><img src="byers house.jpg"><h3>Byers House</h3><p>Will’s home connected to the Upside Down.</p></div>
+            <div class="card"><img src="upside down.jpg"><h3>Upside Down</h3><p>A dark parallel dimension of Hawkins.</p></div>
+            <div class="card"><img src="wormhole.jpg"><h3>Wormhole</h3><p>Gate connecting Hawkins to the Upside Down.</p></div>
+        </div>
+    </section>
+
+    <!-- SEASONS -->
+    <section id="seasons">
+        <h2>Seasons</h2>
+        <div class="grid">
+            <div class="card"><img src="season 1.jpg"><h3>Season 1</h3><p>The disappearance of Will begins everything.</p></div>
+            <div class="card"><img src="season 2.jpg"><h3>Season 2</h3><p>The Mind Flayer rises.</p></div>
+            <div class="card"><img src="season 3.jpg"><h3>Season 3</h3><p>Battle at Starcourt Mall.</p></div>
+            <div class="card"><img src="season 4.png"><h3>Season 4</h3><p>Vecna terrorizes Hawkins.</p></div>
+            <div class="card"><img src="season 5.jpg"><h3>Season 5</h3><p>The final showdown approaches.</p></div>
+        </div>
+    </section>
+
+    <!-- CREATURES -->
+    <section id="creatures">
+        <h2>Creatures</h2>
+        <div class="grid">
+            <div class="card"><img src="demogorgon.jpg"><h3>Demogorgon</h3><p>First terrifying monster from Upside Down.</p></div>
+            <div class="card"><img src="mindflayer.jpg"><h3>Mind Flayer</h3><p>Shadow entity controlling creatures.</p></div>
+            <div class="card"><img src="vecna.jpg"><h3>Vecna</h3><p>Main villain manipulating reality.</p></div>
+        </div>
+    </section>
+
+<script src="main.js"></script>
+</body>
+</html>
